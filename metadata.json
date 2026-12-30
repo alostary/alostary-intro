@@ -1,0 +1,6 @@
+{
+  "name": "ALOSTARY — Customised Commerce Marketplace",
+  "description": "Introduction and early creator registration website for ALOSTARY, a pre-launch customised commerce marketplace starting in Bikaner, Rajasthan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
