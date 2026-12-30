@@ -11,6 +11,8 @@ import { FaqSection } from './components/FaqSection';
 import { CreatorApplicationForm } from './components/CreatorApplicationForm';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
+import { SpeedInsights } from '@vercel/speed-insights/react';
+import { Analytics } from '@vercel/analytics/react';
 
 export default function App() {
   return (
@@ -39,6 +41,10 @@ export default function App() {
       </main>
 
       <Footer />
+
+      <Analytics />
+      <SpeedInsights />
+      
     </div>
   );
 }
